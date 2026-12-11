@@ -1,0 +1,33 @@
+# UE4 仿真器官方二进制与清单
+新建文件夹/Engine/
+新建文件夹/Fish427/
+新建文件夹/Fish427.exe
+新建文件夹/Manifest_*.txt
+
+# 海量历史跑批 CSV 与滚动运行日志
+runs/
+新建文件夹/runs/
+新建文件夹/Scripts/project1/runs/
+fish_run_log.csv
+新建文件夹/fish_run_log*.csv
+新建文件夹/tune_trace_best.csv
+
+# auto 目录仅保留里程碑 .bak、汇总 txt 与 best_params.json
+新建文件夹/auto/*
+!新建文件夹/auto/test-codex2.*.bak
+!新建文件夹/auto/opt_summary*.txt
+!新建文件夹/auto/best_params.json
+
+# 自动化界面调试截图与临时日志/重定向输出
+*.png
+*.log
+新建文件夹/_*.txt
+新建文件夹/_*.tsv
+新建文件夹/proc.txt
+新建文件夹/fish_run_summary.txt
+新建文件夹/tune_console.txt
+
+# 手动旧副本与 Python 缓存
+test-codex2 - 副本.py
+__pycache__/
+*.pyc
